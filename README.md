@@ -47,6 +47,26 @@ Oi_iO делает брендовые миры и игры в Roblox для ро
 
 [107 articles](https://robloxoi.io/blog/) for brand teams, one question per page: how to choose a studio, what a world costs, how Roblox moderates ads, how to measure a branded world.
 
+## Questions and answers
+
+### How much does a branded Roblox world cost?
+A pilot starts at $5,000 to $20,000, a full branded world costs $30,000 to $250,000. The breakdown: [what a Roblox world costs](https://robloxoi.io/roblox-game-cost/).
+
+### How does Oi_iO measure a branded world?
+By player visits, average session time and retention. Average session time across the studio's original games is over 20 minutes. More: [how to measure a branded Roblox world](https://robloxoi.io/blog/measuring-a-branded-roblox-world/).
+
+### Can Oi_iO take over a Roblox game built by another studio?
+Yes. The team audits the existing Luau code and keeps shipping fixes, mechanics, events and seasonal content while the game stays online.
+
+### Which industries does Oi_iO work with?
+Retail, food and FMCG, film, education, banks and fintech, fashion and beauty, tourism. Each has its own page on [robloxoi.io](https://robloxoi.io/).
+
+### Is Roblox brand-safe?
+The answer with Roblox's own rules quoted: [is Roblox brand-safe in 2026](https://robloxoi.io/blog/is-roblox-brand-safe/).
+
+### Is Oi_iO part of Roblox Corporation?
+No. Oi_iO is an independent studio and the developer of [Catch a Plane!](https://robloxoi.io/games/catch-a-plane/) and other [original Roblox games](https://robloxoi.io/games/).
+
 ## Contact
 
 - Telegram: [@imjustaspectator](https://t.me/imjustaspectator)
