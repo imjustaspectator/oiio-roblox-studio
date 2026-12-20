@@ -47,6 +47,21 @@ Oi_iO делает брендовые миры и игры в Roblox для ро
 
 [107 articles](https://robloxoi.io/blog/) for brand teams, one question per page: how to choose a studio, what a world costs, how Roblox moderates ads, how to measure a branded world.
 
+## Guides
+
+Step-by-step answers for brand teams, each with a link to the full article on robloxoi.io:
+
+- [How a brand enters Roblox: the first 90 days](guides/brand-first-90-days-in-roblox.md)
+- [How much do Roblox ads cost in 2026?](guides/how-much-do-roblox-ads-cost.md)
+- [How do you choose a Roblox agency for a brand?](guides/how-to-choose-a-roblox-agency.md)
+- [How do you commission a Roblox game for a brand?](guides/how-to-order-a-roblox-game.md)
+- [How do you promote a Roblox place and get players?](guides/how-to-promote-a-roblox-place.md)
+- [How do you check the Roblox numbers in a proposal?](guides/how-to-read-roblox-numbers-before-signing.md)
+- [Where should a brand start on Roblox with a small budget?](guides/starting-roblox-on-a-small-budget.md)
+- [What should a Roblox project brief include?](guides/writing-a-roblox-brief.md)
+
+All guides: [guides/](guides/index.md)
+
 ## Questions and answers
 
 ### How much does a branded Roblox world cost?
